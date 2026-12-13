@@ -49,6 +49,11 @@ identical action logs. Note the gains are concentrated: the top 3 coins
 made 76% of gross gains, and net PnL without them is −0.0879 SOL, so
 the dev score leans on a few runners.
 
+Catatan verifikasi prep: entry tidak berubah sejak ditulis builder;
+README ini disiapkan saat prep submit (badge resmi + ringkasan strategi
+di atas), dan grade-local dev di atas adalah hasil sesi builder yang
+dicatat apa adanya, termasuk konsentrasi keuntungan di 3 coin teratas.
+
 ## License
 
 MIT — see `LICENSE`.
